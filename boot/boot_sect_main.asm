@@ -25,6 +25,6 @@ HELLO_MSG:
 GOODBYE_MSG:
     db 'Goodbye!', 0
 
-; 填充到 512 字节，并在末尾写入 BIOS 识别用的启动签名。
+; padding and magic number
 times 510-($-$$) db 0
 dw 0xaa55
